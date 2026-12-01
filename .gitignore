@@ -1,0 +1,10 @@
+# local-only working files (not deployed)
+_*/
+images/_*
+sed*
+*.zip
+catalog/
+new-language-sites/
+reports/
+GA4_BAIDU_YANDEX_GUIDE.md
+SEO_REGISTRATION_GUIDE.md
